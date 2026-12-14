@@ -68,8 +68,14 @@ def test_admin_knowledge_models_and_rbac(page,site):
     login(page,site,'admin');expect(page.get_by_role('heading',name='Operations center')).to_be_visible();page.get_by_role('link',name='Knowledge base',exact=True).click();expect(page.get_by_role('heading',name='Upload policy document')).to_be_visible()
     page.get_by_label('Policy title').fill('Browser lounge policy');page.get_by_label('Policy content').fill('Orchidlounge test access costs 500 credits.');page.get_by_role('button',name='Save policy').click();expect(page.get_by_role('cell',name='Browser lounge policy')).to_be_visible()
     page.get_by_label('Search policies').fill('Orchidlounge test access');page.get_by_role('button',name='Retrieve',exact=True).click();expect(page.get_by_text('#1 Browser lounge policy',exact=False)).to_be_visible()
-    page.get_by_role('link',name='AI models',exact=True).click();expect(page.get_by_role('heading',name='LLM routing')).to_be_visible();page.get_by_label('Provider',exact=True).select_option('openai');page.get_by_label('Exact model / deployment ID').fill('test-model');page.get_by_label('Fallback model (optional)').fill('demo');page.get_by_role('button',name='Save configuration').click();expect(page.get_by_label('Exact model / deployment ID')).to_have_value('test-model')
-    page.get_by_label('Provider',exact=True).select_option('demo');page.get_by_label('Fallback model (optional)').fill('');page.get_by_role('button',name='Save configuration').click();expect(page.get_by_label('Provider',exact=True)).to_have_value('demo')
+    page.get_by_role('link',name='AI models',exact=True).click();expect(page.get_by_role('heading',name='LLM routing')).to_be_visible();page.get_by_label('Provider',exact=True).select_option('openai');page.get_by_label('Exact model / deployment ID').fill('test-model');page.get_by_label('Fallback model (optional)').fill('demo')
+    with page.expect_response(lambda r: r.url.endswith('/api/admin/models') and r.request.method=='GET'):
+        page.get_by_role('button',name='Save configuration').click()
+    expect(page.get_by_label('Exact model / deployment ID')).to_have_value('test-model')
+    page.get_by_label('Provider',exact=True).select_option('demo');page.get_by_label('Fallback model (optional)').fill('')
+    with page.expect_response(lambda r: r.url.endswith('/api/admin/models') and r.request.method=='GET'):
+        page.get_by_role('button',name='Save configuration').click()
+    expect(page.get_by_label('Provider',exact=True)).to_have_value('demo')
     page.get_by_role('button',name='Sign out').click();login(page,site);page.goto(site+'/admin');expect(page.get_by_role('heading',name='Administrator access required')).to_be_visible()
 
 def test_mobile_layout_and_theme(browser,site):
