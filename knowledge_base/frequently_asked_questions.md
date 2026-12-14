@@ -1,0 +1,2 @@
+# Customer support and booking references
+A booking reference (PNR) is a six-character code. Sign in to view only bookings associated with your account. The demo traveler has sample booking AX7B92. Download the itinerary from Manage bookings. For lost property, payment disputes, name corrections or complex issues, create a customer support ticket. A human agent is not actually contacted in the demo, but the ticket is stored and can be managed by the admin. Support is available in the chat interface.

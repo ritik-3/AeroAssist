@@ -1,0 +1,51 @@
+# Optional local advanced stack; layer on compose.yml.
+services:
+  aeroassist:
+    build:
+      context: .
+      target: full
+    environment:
+      DATABASE_URL: mysql+pymysql://aeroassist:${MYSQL_PASSWORD:-local-aero-db-password}@mysql:3306/aeroassist?charset=utf8mb4
+      QDRANT_URL: http://qdrant:6333
+      REDIS_URL: redis://redis:6379/0
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-hash}
+      RERANKER_MODEL: ${RERANKER_MODEL:-}
+      OLLAMA_API_BASE: ${OLLAMA_API_BASE:-http://host.docker.internal:11434}
+    depends_on:
+      mysql:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+      redis:
+        condition: service_healthy
+    volumes:
+      - model_cache:/home/appuser/.cache
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: aeroassist
+      MYSQL_USER: aeroassist
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-local-aero-db-password}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-local-aero-root-password}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u root -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  qdrant:
+    image: qdrant/qdrant:v1.15.0
+    volumes:
+      - qdrant_data:/qdrant/storage
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+volumes:
+  mysql_data:
+  qdrant_data:
+  model_cache:

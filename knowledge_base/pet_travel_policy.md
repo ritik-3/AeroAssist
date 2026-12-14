@@ -1,0 +1,2 @@
+# Traveling with pets
+Small cats and dogs may travel subject to advance approval, available capacity and a suitable carrier. The combined pet and carrier weight limit is 7 kg for cabin travel. Contact customer support at least 72 hours before departure to request approval and confirm fees. Service animal requirements differ; request accessibility assistance. The demo does not issue pet reservations.

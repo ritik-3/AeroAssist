@@ -1,0 +1,2 @@
+# Accessibility and special assistance
+Wheelchair assistance and other accessibility support may be requested at least 48 hours before departure through customer support. Assistance is provided without an extra service fee in the fictional policy. Passengers requiring medical clearance should contact support before travel. Customers may request help with mobility, hearing or visual accessibility. Create a support ticket to request an agent.

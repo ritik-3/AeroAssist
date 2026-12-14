@@ -1,0 +1,2 @@
+# Check-in and boarding
+Online check-in opens 48 hours before departure and closes 2 hours before departure for domestic flights. Arrive at the airport at least 2 hours before domestic departure and 3 hours before international departure. Airport check-in closes 60 minutes before domestic departure. Boarding gates close 25 minutes before departure. Carry a valid government-issued photo ID and booking reference. Online check-in and boarding pass issuance are informational only in this demo.

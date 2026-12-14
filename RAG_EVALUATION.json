@@ -1,0 +1,145 @@
+{
+  "cases": 12,
+  "hit_at_1": 1.0,
+  "recall_at_3": 1.0,
+  "total_ms": 19.36,
+  "results": [
+    {
+      "query": "Economy checked baggage allowance",
+      "expected": "Baggage Policy",
+      "top3": [
+        "Baggage Policy",
+        "Fare Rules"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 10.01
+    },
+    {
+      "query": "When can I check in online?",
+      "expected": "Checkin Guidelines",
+      "top3": [
+        "Checkin Guidelines",
+        "Flight Delay Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.97
+    },
+    {
+      "query": "cancellation refund fee",
+      "expected": "Cancellation Policy",
+      "top3": [
+        "Cancellation Policy",
+        "Rescheduling Policy",
+        "Fare Rules"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.74
+    },
+    {
+      "query": "reschedule change flight fee",
+      "expected": "Rescheduling Policy",
+      "top3": [
+        "Rescheduling Policy",
+        "Flight Delay Policy",
+        "Cancellation Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.81
+    },
+    {
+      "query": "can I travel with my dog?",
+      "expected": "Pet Travel Policy",
+      "top3": [
+        "Pet Travel Policy",
+        "International Travel",
+        "Special Assistance"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.69
+    },
+    {
+      "query": "wheelchair accessibility assistance",
+      "expected": "Special Assistance",
+      "top3": [
+        "Special Assistance",
+        "Pet Travel Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.98
+    },
+    {
+      "query": "passport visa travel documents",
+      "expected": "International Travel",
+      "top3": [
+        "International Travel",
+        "Pet Travel Policy",
+        "Special Assistance"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.82
+    },
+    {
+      "query": "loyalty points expiry",
+      "expected": "Loyalty Program",
+      "top3": [
+        "Loyalty Program"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.73
+    },
+    {
+      "query": "flight delay refreshments",
+      "expected": "Flight Delay Policy",
+      "top3": [
+        "Flight Delay Policy",
+        "Rescheduling Policy",
+        "Fare Rules"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.69
+    },
+    {
+      "query": "seat availability and simulated payment",
+      "expected": "Fare Rules",
+      "top3": [
+        "Fare Rules",
+        "Baggage Policy",
+        "Frequently Asked Questions"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.72
+    },
+    {
+      "query": "lost property support ticket",
+      "expected": "Frequently Asked Questions",
+      "top3": [
+        "Frequently Asked Questions",
+        "Special Assistance",
+        "Pet Travel Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.85
+    },
+    {
+      "query": "सामान कितना?",
+      "expected": "Baggage Policy",
+      "top3": [
+        "Baggage Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "latency_ms": 0.85
+    }
+  ]
+}

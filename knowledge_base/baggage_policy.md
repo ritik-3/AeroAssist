@@ -1,0 +1,2 @@
+# Baggage allowance
+AeroAssist's fictional AeroAir Economy fares include 15 kg checked baggage and one 7 kg cabin bag. The cabin bag must fit within 55 × 35 × 25 cm. One small personal item may fit beneath the seat. Business cabin (not sold in this demo) includes 30 kg checked and 10 kg cabin baggage. Infant allowance is 10 kg checked baggage. Additional checked baggage can be purchased for ₹600 per kg at the airport or ₹450 per kg in advance. Oversized sporting equipment requires a support request. These allowances apply only to this simulated airline.

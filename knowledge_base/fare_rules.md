@@ -1,0 +1,2 @@
+# Fares, seats and payments
+All displayed prices are simulated INR fares for one Economy passenger, including demo taxes. Flight inventory is updated when a demo booking is confirmed or cancelled. Seat counts show remaining availability, not a seat map or assigned seat number. No credit card or payment details are collected. A confirmed booking is a simulated record only. Use Manage bookings to view your booking and itinerary.

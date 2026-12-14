@@ -1,0 +1,2 @@
+# Flight changes and rescheduling
+A confirmed booking may be changed to another available flight on the same route before its scheduled date or on that date in this calendar-day demo. The change fee is ₹750 per passenger plus any positive fare difference. A lower new fare does not result in a cash refund. Select the new flight, review the updated amount and confirm. The quote expires after ten minutes. The demo does not process payments. Origin and destination changes require a new booking.

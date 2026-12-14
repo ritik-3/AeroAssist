@@ -1,0 +1,2 @@
+-r requirements-providers.txt
+sentence-transformers>=3,<7

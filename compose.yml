@@ -1,0 +1,20 @@
+services:
+  aeroassist:
+    build:
+      context: .
+      target: demo
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: sqlite:////app/data/aeroassist.db
+      DEMO_MODE: ${DEMO_MODE:-true}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - aero_data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+volumes:
+  aero_data:
